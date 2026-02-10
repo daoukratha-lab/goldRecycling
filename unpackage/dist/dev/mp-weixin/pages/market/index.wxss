@@ -1,0 +1,64 @@
+
+.page {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+  padding: 30rpx;
+}
+
+/* 表格头 */
+.table-header {
+  display: flex;
+  background-color: #FFD700;
+  border-radius: 12rpx;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* 每列固定宽度 */
+.col {
+  width: 25%;       /* 每列固定为 25% 宽度 */
+  text-align: center; /* 文字居中 */
+  line-height: 60rpx;
+  font-size: 28rpx;
+}
+
+/* 表格内容 */
+.table-body {
+  margin-top: 10rpx;
+}
+.table-row {
+  display: flex;
+  background-color: #fff;
+  margin-bottom: 10rpx;
+  border-radius: 12rpx;
+  box-shadow: 0 6rpx 12rpx rgba(0,0,0,0.05);
+  height: 60rpx;
+  align-items: center;  /* 垂直居中 */
+}
+.col-highlow {
+  display: flex;
+  flex-direction: column;  /* 垂直排列 */
+  align-items: center;     /* 居中对齐 */
+  justify-content: center;
+  line-height: 32rpx;
+}
+.high {
+  color: #FF4D4F; /* 高价红色 */
+  font-weight: bold;
+  font-size: 28rpx;
+}
+.low {
+  color: #52C41A; /* 低价绿色 */
+  font-weight: bold;
+  font-size: 28rpx;
+}
+
+/* 底部说明 */
+.tips {
+  margin-top: 30rpx;
+  color: #999;
+  font-size: 24rpx;
+  display: flex;
+  justify-content: space-between;
+}
+

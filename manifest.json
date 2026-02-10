@@ -1,0 +1,14 @@
+{
+    "name" : "gold-recycle",
+    "appid" : "__UNI__GOLD",
+    "versionName" : "1.0.0",
+    "versionCode" : "100",
+    "sassImplementationName" : "node-sass",
+    "mp-weixin" : {
+        "appid" : "",
+        "setting" : {
+            "urlCheck" : false
+        }
+    },
+    "vueVersion" : "2"
+}

@@ -1,0 +1,198 @@
+
+.page{
+  background:#FFF7E6;
+  min-height:100vh;
+  padding-bottom:120rpx;
+}
+
+/* 步骤 */
+.step-card{
+  background:#FFF3CC;
+  padding:20rpx;
+}
+.steps{
+  display:flex;
+  flex-wrap:wrap;
+}
+.step-item{
+  width:25%;
+  display:flex;
+  align-items:center;
+  margin-bottom:20rpx;
+}
+.dot{
+  width:36rpx;
+  height:36rpx;
+  border-radius:50%;
+  background:#ddd;
+  color:#fff;
+  text-align:center;
+  line-height:36rpx;
+  margin-right:10rpx;
+}
+.dot.active{
+  background:#FFA500;
+}
+.step-text{
+  font-size:22rpx;
+  color:#999;
+}
+.step-text.active{
+  color:#FFA500;
+}
+
+/* 优势 */
+.advantage-card{
+  background:#fff;
+  margin:20rpx;
+  padding:20rpx;
+  border-radius:16rpx;
+  display:flex;
+}
+.adv-item{
+  flex:1;
+  text-align:center;
+}
+.adv-icon{
+  width:60rpx;
+  height:60rpx;
+}
+.adv-title{
+  font-size:26rpx;
+  font-weight:bold;
+  display:block;
+}
+.adv-desc{
+  font-size:22rpx;
+  color:#999;
+}
+
+/* 金价 */
+.price-card{
+  background:#fff;
+  margin:20rpx;
+  padding:30rpx;
+  border-radius:16rpx;
+  text-align:center;
+}
+.price{
+  font-size:56rpx;
+  color:#FFA500;
+  font-weight:bold;
+}
+.unit{
+  font-size:26rpx;
+}
+
+/* 估价 */
+.estimate-card{
+  background:#FFF;
+  margin:20rpx;
+  padding:30rpx;
+  border-radius:16rpx;
+  text-align:center;
+}
+.estimate-price{
+  font-size:48rpx;
+  color:#FFA500;
+  font-weight:bold;
+}
+.estimate-btn{
+  margin-top:20rpx;
+  border:1rpx solid #FFA500;
+  color:#FFA500;
+  border-radius:30rpx;
+  padding:12rpx 0;
+}
+
+/* 回收项 */
+.item-card{
+  background:#fff;
+  margin:20rpx;
+  padding:30rpx;
+  border-radius:16rpx;
+  display:flex;
+  justify-content:space-between;
+}
+.item-name{
+  font-size:30rpx;
+  font-weight:bold;
+}
+.item-desc{
+  font-size:22rpx;
+  color:#999;
+}
+.weight-input{
+  width:120rpx;
+  border-bottom:1rpx solid #ddd;
+  text-align:center;
+}
+
+/* 底部 */
+.bottom-bar{
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  background:#fff;
+  padding:20rpx;
+  display:flex;
+  align-items:center;
+}
+.bottom-left{
+  flex:1;
+}
+.amount{
+  color:#FFA500;
+  font-size:36rpx;
+  font-weight:bold;
+}
+.next-btn{
+  width:220rpx;
+  height:80rpx;
+  border-radius:40rpx;
+  background:#ccc;
+  color:#fff;
+  text-align:center;
+  line-height:80rpx;
+}
+.next-btn.active{
+  background:#FFA500;
+}
+
+/* 温馨提示 */
+.tips-card{
+  background:#FFF;
+  margin:20rpx;
+  padding:30rpx;
+  border-radius:16rpx;
+  box-shadow:0 6rpx 18rpx rgba(0,0,0,0.05);
+}
+.tips-title{
+  font-size:28rpx;
+  font-weight:bold;
+  color:#333;
+  margin-bottom:16rpx;
+  position:relative;
+  padding-left:20rpx;
+}
+.tips-title::before{
+  content:'';
+  position:absolute;
+  left:0;
+  top:8rpx;
+  width:6rpx;
+  height:28rpx;
+  background:#FFA500;
+  border-radius:3rpx;
+}
+.tips-list{
+  font-size:24rpx;
+  color:#666;
+  line-height:40rpx;
+}
+.tips-item{
+  margin-bottom:8rpx;
+}
+
+

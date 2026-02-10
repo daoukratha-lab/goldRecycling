@@ -1,0 +1,7 @@
+@charset "UTF-8";
+/* 全局 SCSS 变量 & 公共样式 */
+page {
+  background-color: #f7f7f7;
+}
+/* App 级样式 */
+

@@ -1,0 +1,122 @@
+
+.page {
+  background: #F7F7F7;
+  padding-bottom: 160rpx;
+}
+.card {
+  background: #fff;
+  margin: 20rpx;
+  padding: 30rpx;
+  border-radius: 16rpx;
+}
+.card-title {
+  font-size: 30rpx;
+  font-weight: bold;
+  margin-bottom: 10rpx;
+}
+.card-sub {
+  font-size: 24rpx;
+  color: #999;
+  margin-bottom: 20rpx;
+}
+.img-list {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 10rpx;
+}
+.img-item {
+  width: 140rpx;
+  height: 140rpx;
+  margin-right: 16rpx;
+  margin-bottom: 16rpx;
+  border-radius: 12rpx;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+}
+.img-add {
+  border: 2rpx dashed #FFA500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.add-icon {
+  font-size: 60rpx;
+  color: #FFA500;
+}
+.img-item .img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.delete-btn {
+  position: absolute;
+  top: -10rpx;
+  right: -10rpx;
+  width: 36rpx;
+  height: 36rpx;
+  background: #FFA500;
+  color: #fff;
+  text-align: center;
+  line-height: 36rpx;
+  border-radius: 50%;
+  font-size: 28rpx;
+  z-index: 10;
+}
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24rpx 0;
+  border-bottom: 1rpx solid #eee;
+  font-size: 28rpx;
+}
+.status {
+  color: #999;
+}
+.tips-card {
+  background: #fff;
+  margin: 20rpx;
+  padding: 30rpx;
+  border-radius: 16rpx;
+}
+.tips-title {
+  font-weight: bold;
+  font-size: 28rpx;
+  margin-bottom: 12rpx;
+}
+.tips-item {
+  font-size: 24rpx;
+  color: #666;
+  margin-bottom: 8rpx;
+}
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #fff;
+  padding: 20rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.bottom-text {
+  font-size: 24rpx;
+  color: #999;
+  margin-bottom: 12rpx;
+}
+.next-btn {
+  width: 650rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  text-align: center;
+  border-radius: 44rpx;
+  background: #ccc;
+  color: #fff;
+  font-size: 30rpx;
+}
+.next-btn.active {
+  background: #FFA500;
+}
+

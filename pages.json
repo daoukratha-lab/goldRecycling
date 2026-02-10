@@ -1,0 +1,84 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "首页",
+        "navigationBarBackgroundColor": "#D4AF37",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/market/index",
+      "style": {
+        "navigationBarTitleText": "行情",
+        "navigationBarBackgroundColor": "#D4AF37",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/store/index",
+      "style": {
+        "navigationBarTitleText": "门店服务",
+        "navigationBarBackgroundColor": "#D4AF37",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationBarBackgroundColor": "#D4AF37",
+        "navigationBarTextStyle": "white"
+      }
+    },
+	{
+	  "path": "pages/index/online",
+	  "style": {
+	    "navigationBarTitleText": "线上回收",
+	    "navigationBarBackgroundColor": "#D4AF37",
+	    "navigationBarTextStyle": "white"
+	  }
+	},
+	{
+	  "path": "pages/index/recycle",
+	  "style": {
+	    "navigationBarTitleText": "线上回收",
+	    "navigationBarBackgroundColor": "#D4AF37",
+	    "navigationBarTextStyle": "white"
+	  }
+	}
+  ],
+  "tabBar": {
+    "color": "#666666",
+    "selectedColor": "#D4AF37",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home_active.png"
+      },
+      {
+        "pagePath": "pages/market/index",
+        "text": "行情",
+        "iconPath": "static/tabbar/market.png",
+        "selectedIconPath": "static/tabbar/market_active.png"
+      },
+      {
+        "pagePath": "pages/store/index",
+        "text": "门店",
+        "iconPath": "static/tabbar/store.png",
+        "selectedIconPath": "static/tabbar/store_active.png"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的",
+        "iconPath": "static/tabbar/mine.png",
+        "selectedIconPath": "static/tabbar/mine_active.png"
+      }
+    ]
+  }
+}
